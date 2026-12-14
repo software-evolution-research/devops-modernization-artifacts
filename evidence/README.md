@@ -380,7 +380,7 @@ Cada registro contém quatro campos separados pelo caractere `|`:
 
 As datas foram preservadas no formato ISO 8601, incluindo as informações de fuso horário.
 
-O arquivo foi disponibilizado com codificação UTF-8.
+O arquivo foi armazenado com codificação UTF-8 e permanece sob acesso restrito.
 
 ### Consolidação do histórico
 
@@ -537,10 +537,12 @@ As classificações e suas respectivas justificativas podem ser consultadas na m
 
 | Artefato | Acesso |
 |----------|--------|
-| Matriz de classificação | [devops_classification.xlsx](../taxonomy/classification/devops_classification.xlsx) |
+| Instanciação revisada | [XLSX](../taxonomy/classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | [XLSX](../taxonomy/classification/devops_classification_reassessment_matrix.xlsx) |
+| Instanciação original | [XLSX](../taxonomy/classification/devops_classification.xlsx) |
 | Documentação da instanciação | [README](../taxonomy/instantiation/README.md) |
-| Cenário legado | [PDF](../taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf) |
-| Cenário modernizado | [PDF](../taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf) |
+| Cenário legado revisado | [PDF](../taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) |
+| Cenário modernizado revisado | [PDF](../taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) |
 
 [↑ Voltar ao sumário](#sumário)
 
@@ -725,10 +727,10 @@ Os artefatos disponibilizados neste diretório permitem verificar as observaçõ
 |-----------|-----------------|
 | Consulta às fontes empíricas sanitizadas | Restrita. |
 | Consulta aos relatórios quantitativos | Disponível. |
-| Identificação dos indicadores Q_01–Q_14 | Disponível. |
+| Consulta aos indicadores Q_01–Q_14 | Disponível nos relatórios quantitativos, observada a ressalva sobre Q_07 e Q_08. |
 | Consulta ao histórico sanitizado de commits | Restrita. |
 | Verificação da estrutura dos registros de commits | Descrição disponível. A conferência do arquivo requer acesso autorizado. |
-| Conferência dos indicadores com as fontes publicadas | Possível dentro dos limites das evidências disponibilizadas. |
+| Conferência direta dos indicadores com as fontes empíricas | Depende de acesso autorizado às fontes restritas. |
 | Consulta aos artefatos originais não sanitizados | Restrita. |
 | Reprodução integral da extração das fontes originais | Dependente de acesso autorizado. |
 | Reprodução integral do procedimento de sanitização | Dependente das regras privadas de substituição. |
@@ -807,8 +809,10 @@ Os indicadores quantitativos complementam essa caracterização, mas não substi
 
 | Artefato | Finalidade | Acesso |
 |----------|------------|--------|
-| Matriz de classificação | Consulta às classificações e justificativas dos cenários legado e modernizado. | [XLSX](../taxonomy/classification/devops_classification.xlsx) |
-| Instanciação da taxonomia | Consulta às representações dos dois cenários. | [Documentação](../taxonomy/instantiation/README.md) |
+| Instanciação revisada | Classificações vigentes e justificativas dos dois cenários. | [XLSX](../taxonomy/classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | Rastreabilidade das evidências, dos ajustes e das decisões classificatórias. | [XLSX](../taxonomy/classification/devops_classification_reassessment_matrix.xlsx) |
+| Instanciação original | Registro histórico das classificações anteriores aos ajustes e à reavaliação. | [XLSX](../taxonomy/classification/devops_classification.xlsx) |
+| Instanciação da taxonomia | Consulta aos diagramas revisados dos dois cenários. | [Documentação](../taxonomy/instantiation/README.md) |
 | Análise longitudinal do pipeline | Consulta aos procedimentos e resultados da análise técnica V1–V4. | [Documentação](../pipeline/README.md) |
 | Ciclo de evolução da maturidade DevOps | Consulta à proposta de avaliação e evolução incremental das práticas DevOps. | [Documentação](../taxonomy/evolution-cycle/README.md) |
 | Documentação da taxonomia | Consulta à organização dos artefatos relacionados à taxonomia. | [Documentação](../taxonomy/README.md) |
@@ -827,7 +831,9 @@ Os indicadores quantitativos complementam essa caracterização, mas não substi
 | Fontes empíricas | Acesso restrito. Consulte as descrições neste documento. |
 | Evidências quantitativas | [Consultar indicadores](#evidências-quantitativas) |
 | Histórico de commits | Acesso restrito |
-| Matriz de classificação | [Consultar matriz](../taxonomy/classification/devops_classification.xlsx) |
+| Instanciação revisada | [XLSX](../taxonomy/classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | [XLSX](../taxonomy/classification/devops_classification_reassessment_matrix.xlsx) |
+| Instanciação original | [XLSX](../taxonomy/classification/devops_classification.xlsx) |
 | Instanciação da taxonomia | [Consultar instanciações](../taxonomy/instantiation/README.md) |
 | Análise longitudinal do pipeline | [Consultar análise](../pipeline/README.md) |
 | Ciclo de evolução da maturidade DevOps | [Consultar proposta](../taxonomy/evolution-cycle/README.md) |

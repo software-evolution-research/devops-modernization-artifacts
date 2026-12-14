@@ -25,6 +25,11 @@ Consulte a [instanciação original](./taxonomy/classification/devops_classifica
 - Legado revisado · [PDF](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) e [PNG](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.png)
 - Modernização revisado · [PDF](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) e [PNG](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.png)
 
+Os diagramas revisados representam os valores vigentes. Os originais são registros históricos anteriores à reavaliação.
+
+- Legado original · [PDF](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf) · [PNG](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.png)
+- Modernização original · [PDF](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf) · [PNG](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.png)
+
 As imagens sem o sufixo `_revised` documentam a etapa anterior. Para as justificativas vigentes, consulte a instanciação revisada.
 
 ## Visão geral
@@ -71,7 +76,7 @@ A disponibilização dos artefatos tem como finalidade favorecer a transparênci
 | Testes do instrumento de análise registrados | 38 |
 | Testes do gerador aprovados na primeira integração | 20 |
 | Verificações complementares | 53 |
-| Diagramas de instanciação | 2 |
+| Diagramas de instanciação | 2 revisados e 2 originais históricos |
 | Proposta de ciclo de evolução | 1 |
 
 > [!IMPORTANT]
@@ -116,8 +121,8 @@ A disponibilização dos artefatos tem como finalidade favorecer a transparênci
 | Artefato | Formato | Acesso |
 |----------|:-------:|--------|
 | Matriz de classificação | XLSX | [Consultar](./taxonomy/classification/devops_classification_revised.xlsx) |
-| Instanciação do cenário legado | PDF | [Consultar](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf) |
-| Instanciação do cenário modernizado | PDF | [Consultar](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf) |
+| Instanciação do cenário legado | PDF | [Consultar](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) |
+| Instanciação do cenário modernizado | PDF | [Consultar](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) |
 | Evidências quantitativas do Portal | PDF | [Consultar](./evidence/quantitative/portal-usage-evidence.pdf) |
 | Evidências quantitativas dos pipelines | PDF | [Consultar](./evidence/quantitative/gitlab-pipeline-evidence.pdf) |
 | Histórico sanitizado de commits | TXT | Acesso restrito |
@@ -227,9 +232,13 @@ A integração desses conjuntos permite caracterizar as práticas DevOps conside
     ├── instantiation/
     │   ├── README.md
     │   ├── legacy/
+    │   │   ├── taxonomy_instantiation_legacy_revised.pdf
+    │   │   ├── taxonomy_instantiation_legacy_revised.png
     │   │   ├── taxonomy_instantiation_legacy.pdf
     │   │   └── taxonomy_instantiation_legacy.png
     │   └── modernization/
+    │       ├── taxonomy_instantiation_modernization_revised.pdf
+    │       ├── taxonomy_instantiation_modernization_revised.png
     │       ├── taxonomy_instantiation_modernization.pdf
     │       └── taxonomy_instantiation_modernization.png
     └── evolution-cycle/
@@ -288,6 +297,8 @@ Os relatórios de evidências quantitativas apresentam indicadores descritivos u
 | Uso operacional do Portal | 5 |
 | Pipeline de integração | 9 |
 | **Total** | **14** |
+
+Dos 14 indicadores documentados, Q_07 e Q_08 foram omitidos desta versão do artigo porque as distribuições dos estados das execuções permanecem sem reconciliação. Consulte a [ressalva sobre Q_07 e Q_08](./evidence/README.md#ressalva-sobre-q_07-e-q_08).
 
 Os indicadores quantitativos são utilizados para caracterizar as condições observadas no recorte temporal da pesquisa.
 
@@ -655,14 +666,14 @@ A instanciação do cenário legado representa as condições organizacionais e 
 
 Nesse cenário, predominavam a especialização funcional das equipes, a heterogeneidade tecnológica, o compartilhamento limitado de conhecimentos e responsabilidades e a realização predominantemente manual das atividades de desenvolvimento e operação.
 
-[![Instanciação da taxonomia DevOps no cenário legado](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.png)](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf)
+[![Instanciação da taxonomia DevOps no cenário legado](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.png)](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf)
 
 *Figura 1 – Instanciação da taxonomia harmonizada DevOps no cenário legado.*
 
 | Formato | Acesso |
 |---------|--------|
-| PDF | [Consultar diagrama](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf) |
-| PNG | [Consultar imagem](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.png) |
+| PDF | [Consultar diagrama](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) |
+| PNG | [Consultar imagem](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.png) |
 
 ### 6.3. Instanciação do cenário modernizado
 
@@ -676,14 +687,14 @@ A utilização dos mecanismos de automação disponibilizados pela plataforma co
 
 Embora esses mecanismos automatizem parte das atividades, sua integração ao fluxo de desenvolvimento e operação ainda apresenta limitações e dependências de intervenções humanas.
 
-[![Instanciação da taxonomia DevOps no cenário modernizado](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.png)](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf)
+[![Instanciação da taxonomia DevOps no cenário modernizado](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.png)](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf)
 
 *Figura 2 – Instanciação da taxonomia harmonizada DevOps no cenário modernizado.*
 
 | Formato | Acesso |
 |---------|--------|
-| PDF | [Consultar diagrama](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf) |
-| PNG | [Consultar imagem](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.png) |
+| PDF | [Consultar diagrama](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) |
+| PNG | [Consultar imagem](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.png) |
 
 ### 6.4. Interpretação dos diagramas
 
@@ -697,7 +708,9 @@ Sua interpretação deve considerar os valores atribuídos e as respectivas just
 
 ### 6.5. Práticas de automação do ciclo de vida da aplicação
 
-> **Leitura histórica.** Os exemplos de entrega, implantação e recuperação abaixo descrevem a etapa anterior à reavaliação. Para comparar os cenários no artigo, consulte os valores consolidados a seguir. As classificações de Team e Technology distinguem adoção pela equipe e capacidade tecnológica.
+#### Classificações vigentes após a reavaliação
+
+A tabela apresenta os valores consolidados das práticas da equipe (Team) e das capacidades tecnológicas (Technology) nos dois cenários.
 
 | Elemento | Legado | Modernização | Justificativas |
 |---|---|---|---|
@@ -707,11 +720,13 @@ Sua interpretação deve considerar os valores atribuídos e as respectivas just
 | TC_06 | partial | partial | L_48 / M_53 |
 | TC_08 | partial | partial | L_50 / M_55 |
 
-#### Registro anterior à reavaliação
+#### Registro histórico anterior à reavaliação
+
+Os valores da tabela histórica abaixo foram substituídos na reavaliação e não representam as classificações vigentes.
 
 A instanciação da perspectiva Technology contempla práticas relacionadas à automação do ciclo de vida da aplicação, representadas na classe ALM e na interface `ALM_Interface`.
 
-Entre as classificações atribuídas, destacam-se as práticas relacionadas à entrega, à implantação e à recuperação da aplicação.
+A tabela a seguir preserva o registro histórico dessas três operações.
 
 | Prática | Cenário legado | Cenário modernizado | Justificativa da modernização |
 |---------|:--------------:|:-------------------:|:-----------------------------:|
@@ -727,25 +742,28 @@ Entre as classificações atribuídas, destacam-se as práticas relacionadas à 
 | Continuous Deployment | Execução automatizada da implantação por meio da plataforma corporativa. | Acionamento manual da publicação e ausência de promoção automática entre ambientes. |
 | Recovery Automation | Implantação automatizada de uma versão anterior por meio da plataforma corporativa. | Identificação manual da falha e acionamento manual do rollback. |
 
-A classificação `partial` considera a existência de mecanismos de automação padronizados e utilizados pela equipe, embora permaneçam limitações relacionadas à integração dessas capacidades ao fluxo de desenvolvimento e operação.
+Na perspectiva Technology, a preparação automatizada de versões pela plataforma corporativa sustenta a classificação `present` para a entrega contínua (TC_05) na modernização. A implantação (TC_06) e a recuperação (TC_08) são automatizadas na execução, mas dependem de acionamento humano e permanecem classificadas como `partial`.
 
 As justificativas completas estão disponíveis na matriz de classificação e na documentação da instanciação.
 
 ### 6.6. Distinção entre Team e Technology
 
-A disponibilidade de mecanismos tecnológicos de automação não implica, isoladamente, a adoção da prática correspondente pela equipe.
+A tabela apresenta as classificações vigentes após a reavaliação. A disponibilidade de mecanismos tecnológicos de automação não implica, isoladamente, a adoção da prática correspondente pela equipe.
 
 | Prática | Team — legado | Team — modernizado | Technology — legado | Technology — modernizado |
 |---------|:-------------:|:------------------:|:-------------------:|:------------------------:|
-| Continuous Delivery | `absent` | `partial` | `absent` | `partial` |
-| Continuous Deployment | `absent` | `absent` | `absent` | `partial` |
+| Continuous Delivery | `ad hoc` | `partial` | `partial` | `present` |
+| Continuous Deployment | `absent` | `partial` | `partial` | `partial` |
+| Recovery Automation | — | — | `partial` | `partial` |
 
-No caso da implantação contínua, a perspectiva Technology contempla os mecanismos de automação disponibilizados pela plataforma corporativa.
+O travessão indica que a comparação não inclui uma prática correspondente de Team para TC_08.
 
-Na perspectiva Team, entretanto, não foi evidenciada a adoção da prática de implantação contínua em produção, uma vez que o processo de publicação ainda depende de intervenções humanas.
+A construção única e a promoção do mesmo artefato entre ambientes são oportunidades de aprimoramento. A promoção automática não é requisito para atribuir `present` a TC_05.
+
+Na perspectiva Team, a classificação considera a incorporação dos mecanismos de automação ao fluxo de trabalho da equipe. No cenário modernizado, identificamos a adoção parcial das práticas de entrega e implantação contínuas, embora permaneçam limitações relacionadas à integração das atividades e à necessidade de intervenções humanas.
 
 > [!IMPORTANT]
-> A classificação das capacidades tecnológicas de implantação como `partial` não implica a classificação da prática de implantação contínua da equipe no mesmo nível.
+> A coincidência dos valores de T_39 e TC_06 na modernização decorre de julgamentos distintos sobre a prática da equipe e a capacidade tecnológica.
 
 ### 6.7. Relação com a análise longitudinal do pipeline
 
@@ -787,7 +805,7 @@ flowchart TD
 
 A ausência de evidências de deploy, promoção ou rollback automatizados nos pipelines analisados não comprova a inexistência dessas capacidades em mecanismos externos ao pipeline.
 
-Essa distinção permite compreender a classificação `partial` atribuída às práticas de entrega, implantação e recuperação na perspectiva Technology, sem alterar os resultados determinísticos da análise longitudinal dos pipelines.
+Essa distinção permite compreender as classificações atribuídas às práticas de entrega, implantação e recuperação na perspectiva Technology, considerando os mecanismos disponibilizados pela plataforma corporativa, sem alterar os resultados determinísticos da análise longitudinal dos pipelines.
 
 > [!NOTE]
 > A classificação da automação do pipeline não representa, isoladamente, a maturidade DevOps global da equipe, do projeto ou da organização.
@@ -1041,7 +1059,7 @@ A análise considera a modernização dos sistemas legados associados ao portal 
 
 ### 10.3. Limitações da instanciação
 
-A ausência de determinada prática indica que sua adoção não foi identificada pelas evidências consideradas na análise.
+A classificação de uma prática como ausente requer evidências suficientes de sua não adoção no escopo analisado. A insuficiência de evidências, isoladamente, não fundamenta essa classificação.
 
 A quantidade de classificações alteradas entre os cenários não constitui um índice de maturidade DevOps, considerando que os elementos da taxonomia possuem naturezas e critérios de classificação distintos.
 
@@ -1126,8 +1144,8 @@ A rubrica determinística de classificação da automação do pipeline e o cicl
 | Documentação da taxonomia | [README](./taxonomy/README.md) |
 | Matriz de classificação | [XLSX](./taxonomy/classification/devops_classification_revised.xlsx) |
 | Documentação da instanciação | [README](./taxonomy/instantiation/README.md) |
-| Instanciação do cenário legado | [PDF](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy.pdf) |
-| Instanciação do cenário modernizado | [PDF](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization.pdf) |
+| Instanciação do cenário legado | [PDF](./taxonomy/instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) |
+| Instanciação do cenário modernizado | [PDF](./taxonomy/instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) |
 | Ciclo de evolução da maturidade DevOps | [README](./taxonomy/evolution-cycle/README.md) |
 | Representação do ciclo proposto | [SVG](./taxonomy/evolution-cycle/devops-maturity-evolution-cycle.svg) |
 

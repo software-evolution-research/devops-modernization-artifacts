@@ -59,9 +59,10 @@ A utilização da mesma estrutura conceitual em diferentes momentos poderá favo
 | Artefato | Finalidade | Acesso |
 |----------|------------|--------|
 | Representação do ciclo | Visualização das etapas propostas. | [SVG](./devops-maturity-evolution-cycle.svg) |
-| Instanciação da taxonomia | Consulta às representações dos cenários legado e modernizado. | [Documentação](../instantiation/README.md) |
-| Matriz de classificação | Consulta às classificações e respectivas justificativas. | [XLSX](../classification/devops_classification.xlsx) |
-| Evidências empíricas | Consulta às fontes utilizadas no estudo de caso. | [Documentação](../../evidence/README.md) |
+| Instanciação da taxonomia | Diagramas revisados dos dois cenários. | [Documentação](../instantiation/README.md) |
+| Instanciação revisada | Classificações vigentes e justificativas dos dois cenários. | [XLSX](../classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | Rastreabilidade das evidências, dos ajustes e das decisões classificatórias. | [XLSX](../classification/devops_classification_reassessment_matrix.xlsx) |
+| Evidências empíricas | Consulta aos relatórios de evidências e à documentação da rastreabilidade das fontes empíricas, observadas as restrições de acesso e divulgação. | [Documentação](../../evidence/README.md) |
 | Análise longitudinal do pipeline | Consulta à evolução das práticas de automação dos pipelines V1–V4. | [Documentação](../../pipeline/README.md) |
 
 [↑ Voltar ao sumário](#sumário)
@@ -127,9 +128,10 @@ A classificação dos elementos da taxonomia é fundamentada nas evidências dis
 
 A instanciação realizada no estudo de caso está documentada nos seguintes artefatos:
 
-- [Matriz de classificação](../classification/devops_classification.xlsx).
-- [Diagrama de instanciação do cenário legado](../instantiation/legacy/taxonomy_instantiation_legacy.pdf).
-- [Diagrama de instanciação do cenário modernizado](../instantiation/modernization/taxonomy_instantiation_modernization.pdf).
+- [Instanciação revisada](../classification/devops_classification_revised.xlsx) e [matriz de reavaliação](../classification/devops_classification_reassessment_matrix.xlsx).
+- [Documentação de classificação e acesso à instanciação original](../classification/README.md).
+- [Diagrama revisado do cenário legado](../instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf).
+- [Diagrama revisado do cenário modernizado](../instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf).
 
 ### 2. Identificação das lacunas
 
@@ -254,11 +256,13 @@ A instanciação da perspectiva Technology identificou mecanismos de automação
 
 | Prática | Classificação no cenário modernizado | Limitação identificada | Oportunidade de melhoria |
 |---------|:------------------------------------:|------------------------|--------------------------|
-| Continuous Delivery | `partial` | Ausência de evidências de construção única e promoção do mesmo artefato entre ambientes. | Investigar a adoção de mecanismos de construção única e promoção do artefato entre ambientes. |
+| Continuous Delivery | `present` | Ausência de evidências de construção única e promoção do mesmo artefato entre ambientes. | Investigar a adoção de mecanismos de construção única e promoção do artefato entre ambientes. |
 | Continuous Deployment | `partial` | Dependência de acionamento manual da implantação e ausência de promoção automática entre ambientes. | Investigar a integração entre validação do código e acionamento automatizado da implantação. |
 | Recovery Automation | `partial` | Dependência de identificação manual da falha e acionamento manual do rollback. | Investigar a integração entre detecção de falhas e mecanismos de recuperação. |
 
 As classificações apresentadas correspondem às operações da interface `ALM_Interface`, na perspectiva Technology.
+
+A construção única e a promoção do mesmo artefato entre ambientes são oportunidades de aprimoramento. A promoção automática não é requisito para atribuir `present` a TC_05.
 
 As justificativas associadas a essas classificações estão registradas na matriz de classificação:
 
@@ -268,7 +272,7 @@ As justificativas associadas a essas classificações estão registradas na matr
 | Continuous Deployment | `M_53` |
 | Recovery Automation | `M_55` |
 
-**Fonte:** [Matriz de classificação das práticas DevOps](../classification/devops_classification.xlsx).
+**Fontes:** [Instanciação revisada](../classification/devops_classification_revised.xlsx) e [matriz de reavaliação](../classification/devops_classification_reassessment_matrix.xlsx).
 
 ### Da identificação da lacuna ao planejamento
 
@@ -533,9 +537,10 @@ Díaz et al. (2024). Harmonizing DevOps taxonomies — A grounded theory study. 
 
 | Artefato | Descrição | Acesso |
 |----------|-----------|--------|
-| Instanciação da taxonomia | Documentação das instanciações dos cenários legado e modernizado. | [Consultar](../instantiation/README.md) |
-| Classificação das práticas DevOps | Matriz de classificação e justificativas associadas. | [Consultar](../classification/devops_classification.xlsx) |
-| Evidências empíricas | Fontes utilizadas na fundamentação das classificações. | [Consultar](../../evidence/README.md) |
+| Instanciação da taxonomia | Diagramas revisados dos dois cenários. | [Documentação](../instantiation/README.md) |
+| Instanciação revisada | Classificações vigentes e justificativas dos dois cenários. | [XLSX](../classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | Rastreabilidade das evidências, dos ajustes e das decisões classificatórias. | [XLSX](../classification/devops_classification_reassessment_matrix.xlsx) |
+| Evidências empíricas | Consulta aos relatórios de evidências e à documentação da rastreabilidade das fontes empíricas, observadas as restrições de acesso e divulgação. | [Documentação](../../evidence/README.md) |
 | Análise longitudinal do pipeline | Procedimentos e resultados da análise das versões V1–V4. | [Consultar](../../pipeline/README.md) |
 | Documentação da taxonomia | Organização dos artefatos relacionados à taxonomia harmonizada DevOps. | [Consultar](../README.md) |
 
@@ -552,8 +557,10 @@ Díaz et al. (2024). Harmonizing DevOps taxonomies — A grounded theory study. 
 | Sumário deste documento | [Voltar ao sumário](#sumário) |
 | Representação do ciclo | [Consultar figura](#representação-do-ciclo) |
 | Instanciação da taxonomia | [Consultar instanciações](../instantiation/README.md) |
-| Matriz de classificação | [Consultar matriz](../classification/devops_classification.xlsx) |
-| Evidências empíricas | [Consultar evidências](../../evidence/README.md) |
+| Instanciação revisada | [XLSX](../classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | [XLSX](../classification/devops_classification_reassessment_matrix.xlsx) |
+| Diagramas revisados | [Legado](../instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) e [modernização](../instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) |
+| Evidências empíricas | Consulta aos relatórios de evidências e à documentação da rastreabilidade das fontes empíricas, observadas as restrições de acesso e divulgação. [Documentação](../../evidence/README.md) |
 | Análise longitudinal do pipeline | [Consultar análise](../../pipeline/README.md) |
 
 ---

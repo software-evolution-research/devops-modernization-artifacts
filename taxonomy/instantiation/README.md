@@ -17,6 +17,11 @@ Consulte a [instanciação original](../classification/devops_classification.xls
 - Legado revisado · [PDF](../instantiation/legacy/taxonomy_instantiation_legacy_revised.pdf) e [PNG](../instantiation/legacy/taxonomy_instantiation_legacy_revised.png)
 - Modernização revisado · [PDF](../instantiation/modernization/taxonomy_instantiation_modernization_revised.pdf) e [PNG](../instantiation/modernization/taxonomy_instantiation_modernization_revised.png)
 
+Os diagramas revisados representam os valores vigentes. Os originais são registros históricos anteriores à reavaliação.
+
+- Legado original · [PDF](./legacy/taxonomy_instantiation_legacy.pdf) · [PNG](./legacy/taxonomy_instantiation_legacy.png)
+- Modernização original · [PDF](./modernization/taxonomy_instantiation_modernization.pdf) · [PNG](./modernization/taxonomy_instantiation_modernization.png)
+
 As imagens sem o sufixo `_revised` documentam a etapa anterior. Para as justificativas vigentes, consulte a instanciação revisada.
 
 ## Visão geral
@@ -33,9 +38,11 @@ A instanciação foi realizada considerando dois cenários: o cenário legado e 
 | Perspectivas da taxonomia | 3 |
 | Classificações por cenário | 60 |
 | Classificações nos dois cenários | 120 |
-| Diagramas de instanciação | 2 |
+| Diagramas originais (históricos) | 2 |
+| Diagramas revisados (vigentes) | 2 |
 | Formatos de disponibilização | 2 |
-| Matriz de classificação | 1 |
+| Arquivos de diagramas | 8 |
+| Instrumentos de classificação e reavaliação | 3 |
 
 > [!IMPORTANT]
 > A quantidade de classificações representa a abrangência da instanciação realizada no estudo de caso e não constitui um índice de maturidade DevOps.
@@ -69,15 +76,17 @@ A instanciação foi realizada considerando dois cenários: o cenário legado e 
 
 | Cenário | PDF | PNG | Descrição |
 |---------|:---:|:---:|-----------|
-| Legado | [PDF](./legacy/taxonomy_instantiation_legacy.pdf) | [PNG](./legacy/taxonomy_instantiation_legacy.png) | Condições identificadas antes das ações de modernização. |
-| Modernizado | [PDF](./modernization/taxonomy_instantiation_modernization.pdf) | [PNG](./modernization/taxonomy_instantiation_modernization.png) | Condições identificadas durante a modernização dos sistemas legados. |
+| Legado | [PDF](./legacy/taxonomy_instantiation_legacy_revised.pdf) | [PNG](./legacy/taxonomy_instantiation_legacy_revised.png) | Condições identificadas antes das ações de modernização. |
+| Modernizado | [PDF](./modernization/taxonomy_instantiation_modernization_revised.pdf) | [PNG](./modernization/taxonomy_instantiation_modernization_revised.png) | Condições identificadas durante a modernização dos sistemas legados. |
 
 ### Artefatos complementares
 
 | Artefato | Finalidade | Acesso |
 |----------|------------|--------|
-| Matriz de classificação | Consulta aos valores atribuídos e às respectivas justificativas | [XLSX](../classification/devops_classification_revised.xlsx) |
-| Evidências empíricas | Consulta às fontes utilizadas no estudo de caso | [Diretório evidence](../../evidence/) |
+| Instanciação revisada | Classificações vigentes e justificativas dos dois cenários. | [XLSX](../classification/devops_classification_revised.xlsx) |
+| Matriz de reavaliação | Rastreabilidade das evidências, dos ajustes e das decisões classificatórias. | [XLSX](../classification/devops_classification_reassessment_matrix.xlsx) |
+| Instanciação original | Registro histórico das classificações anteriores aos ajustes e à reavaliação. | [XLSX](../classification/devops_classification.xlsx) |
+| Evidências empíricas | Consulta aos relatórios de evidências e à documentação da rastreabilidade das fontes empíricas, observadas as restrições de acesso e divulgação. | [Documentação](../../evidence/README.md) |
 | Análise longitudinal do pipeline | Consulta às evidências técnicas das versões V1–V4 | [Diretório pipeline](../../pipeline/) |
 | Ciclo de evolução da maturidade DevOps | Consulta à proposta de avaliação e evolução incremental | [Documento](../evolution-cycle/README.md) |
 | Documentação da taxonomia | Consulta à organização dos artefatos relacionados à taxonomia | [README](../README.md) |
@@ -95,9 +104,13 @@ A instanciação foi realizada considerando dois cenários: o cenário legado e 
 instantiation/
 ├── README.md
 ├── legacy/
+│   ├── taxonomy_instantiation_legacy_revised.pdf
+│   ├── taxonomy_instantiation_legacy_revised.png
 │   ├── taxonomy_instantiation_legacy.pdf
 │   └── taxonomy_instantiation_legacy.png
 └── modernization/
+    ├── taxonomy_instantiation_modernization_revised.pdf
+    ├── taxonomy_instantiation_modernization_revised.png
     ├── taxonomy_instantiation_modernization.pdf
     └── taxonomy_instantiation_modernization.png
 ```
@@ -121,7 +134,7 @@ Nesse cenário, observa-se a predominância da especialização funcional das eq
 
 ### Diagrama de instanciação
 
-[![Instanciação da taxonomia DevOps no cenário legado](./legacy/taxonomy_instantiation_legacy.png)](./legacy/taxonomy_instantiation_legacy.pdf)
+[![Instanciação da taxonomia DevOps no cenário legado](./legacy/taxonomy_instantiation_legacy_revised.png)](./legacy/taxonomy_instantiation_legacy_revised.pdf)
 
 *Instanciação da taxonomia harmonizada DevOps no cenário legado.*
 
@@ -129,8 +142,8 @@ Nesse cenário, observa-se a predominância da especialização funcional das eq
 
 | Arquivo | Formato | Acesso |
 |---------|:-------:|--------|
-| `taxonomy_instantiation_legacy.pdf` | PDF | [Consultar diagrama](./legacy/taxonomy_instantiation_legacy.pdf) |
-| `taxonomy_instantiation_legacy.png` | PNG | [Consultar imagem](./legacy/taxonomy_instantiation_legacy.png) |
+| `taxonomy_instantiation_legacy_revised.pdf` | PDF | [Consultar diagrama](./legacy/taxonomy_instantiation_legacy_revised.pdf) |
+| `taxonomy_instantiation_legacy_revised.png` | PNG | [Consultar imagem](./legacy/taxonomy_instantiation_legacy_revised.png) |
 
 As classificações atribuídas aos elementos da taxonomia e suas respectivas justificativas podem ser consultadas na [matriz de classificação](../classification/devops_classification_revised.xlsx).
 
@@ -154,7 +167,7 @@ Dessa forma, a existência de mecanismos de automação não implica, isoladamen
 
 ### Diagrama de instanciação
 
-[![Instanciação da taxonomia DevOps no cenário modernizado](./modernization/taxonomy_instantiation_modernization.png)](./modernization/taxonomy_instantiation_modernization.pdf)
+[![Instanciação da taxonomia DevOps no cenário modernizado](./modernization/taxonomy_instantiation_modernization_revised.png)](./modernization/taxonomy_instantiation_modernization_revised.pdf)
 
 *Instanciação da taxonomia harmonizada DevOps no cenário modernizado.*
 
@@ -162,8 +175,8 @@ Dessa forma, a existência de mecanismos de automação não implica, isoladamen
 
 | Arquivo | Formato | Acesso |
 |---------|:-------:|--------|
-| `taxonomy_instantiation_modernization.pdf` | PDF | [Consultar diagrama](./modernization/taxonomy_instantiation_modernization.pdf) |
-| `taxonomy_instantiation_modernization.png` | PNG | [Consultar imagem](./modernization/taxonomy_instantiation_modernization.png) |
+| `taxonomy_instantiation_modernization_revised.pdf` | PDF | [Consultar diagrama](./modernization/taxonomy_instantiation_modernization_revised.pdf) |
+| `taxonomy_instantiation_modernization_revised.png` | PNG | [Consultar imagem](./modernization/taxonomy_instantiation_modernization_revised.png) |
 
 As classificações atribuídas aos elementos da taxonomia e suas respectivas justificativas podem ser consultadas na [matriz de classificação](../classification/devops_classification_revised.xlsx).
 
@@ -275,9 +288,11 @@ A perspectiva Technology contempla práticas relacionadas à automação do cicl
 
 A análise das evidências técnicas e dos mecanismos de automação disponibilizados pela plataforma corporativa permite identificar capacidades relacionadas à entrega, à implantação e à recuperação da aplicação.
 
-### Classificações na perspectiva Technology
+### Automação nas perspectivas Team e Technology
 
-> **Leitura histórica.** Os exemplos de entrega, implantação e recuperação abaixo descrevem a etapa anterior à reavaliação. Para comparar os cenários no artigo, consulte os valores consolidados a seguir. As classificações de Team e Technology distinguem adoção pela equipe e capacidade tecnológica.
+#### Classificações vigentes após a reavaliação
+
+A tabela apresenta os valores consolidados das práticas da equipe (Team) e das capacidades tecnológicas (Technology) nos dois cenários.
 
 | Elemento | Legado | Modernização | Justificativas |
 |---|---|---|---|
@@ -287,7 +302,9 @@ A análise das evidências técnicas e dos mecanismos de automação disponibili
 | TC_06 | partial | partial | L_48 / M_53 |
 | TC_08 | partial | partial | L_50 / M_55 |
 
-#### Registro anterior à reavaliação
+#### Registro histórico anterior à reavaliação
+
+Os valores da tabela histórica abaixo foram substituídos na reavaliação e não representam as classificações vigentes.
 
 | Operação | Cenário legado | Cenário modernizado | Justificativas |
 |----------|:--------------:|:-------------------:|----------------|
@@ -295,7 +312,7 @@ A análise das evidências técnicas e dos mecanismos de automação disponibili
 | `continuous_deployment_CD()` | `absent` | `partial` | `L_48` / `M_53` |
 | `recovery_automation()` | `absent` | `partial` | `L_50` / `M_55` |
 
-### Continuous Delivery — M_52
+### Continuous Delivery — M_52 (avaliação vigente)
 
 O processo de entrega utiliza o versionamento por tags, a conteinerização e a automação da construção da aplicação.
 
@@ -305,7 +322,7 @@ Entretanto, os artefatos analisados apresentam parametrizações específicas de
 
 A publicação depende de ações manuais para o versionamento e o acionamento do processo de implantação.
 
-### Continuous Deployment — M_53
+### Continuous Deployment — M_53 (avaliação vigente)
 
 O cenário modernizado dispõe de mecanismos de automação da implantação por meio da plataforma corporativa.
 
@@ -315,7 +332,7 @@ Esses mecanismos são utilizados de maneira padronizada e recorrente, sendo a im
 
 Embora a execução da implantação seja automatizada, não foram evidenciados mecanismos que integrem a validação do código ao acionamento automático da implantação em produção.
 
-### Recovery Automation — M_55
+### Recovery Automation — M_55 (avaliação vigente)
 
 O cenário modernizado dispõe de um mecanismo de rollback por meio da plataforma corporativa, que permite à equipe selecionar uma versão anterior da aplicação e realizar sua implantação automaticamente.
 
@@ -333,22 +350,23 @@ Não foram evidenciados mecanismos que integrem a detecção de falhas ao aciona
 | Continuous Deployment | Execução automatizada da implantação por meio da plataforma corporativa. | Acionamento manual e ausência de promoção automática entre ambientes. |
 | Recovery Automation | Implantação automatizada de uma versão anterior da aplicação. | Identificação da falha e acionamento do rollback dependentes de intervenção humana. |
 
-A classificação `partial` considera a existência de mecanismos de automação padronizados e utilizados regularmente pela equipe, embora permaneçam limitações relacionadas à integração dessas capacidades ao fluxo de desenvolvimento e operação.
+Na perspectiva Technology, a preparação automatizada de versões pela plataforma corporativa sustenta a classificação `present` para a entrega contínua (TC_05) na modernização. A implantação (TC_06) e a recuperação (TC_08) são automatizadas na execução, mas dependem de acionamento humano e permanecem classificadas como `partial`.
 
 ### Distinção entre as perspectivas Team e Technology
 
-A disponibilidade de mecanismos tecnológicos de automação não implica, isoladamente, a adoção da prática correspondente pela equipe.
+A tabela apresenta as classificações vigentes após a reavaliação. A disponibilidade de mecanismos tecnológicos de automação não implica, isoladamente, a adoção da prática correspondente pela equipe.
 
 | Prática | Perspectiva | Legado | Modernizado |
 |---------|-------------|:------:|:-----------:|
-| Continuous Delivery | Team | `absent` | `partial` |
-| Continuous Delivery | Technology | `absent` | `partial` |
-| Continuous Deployment | Team | `absent` | `absent` |
-| Continuous Deployment | Technology | `absent` | `partial` |
+| Continuous Delivery | Team | `ad hoc` | `partial` |
+| Continuous Delivery | Technology | `partial` | `present` |
+| Continuous Deployment | Team | `absent` | `partial` |
+| Continuous Deployment | Technology | `partial` | `partial` |
+| Recovery Automation | Technology | `partial` | `partial` |
 
-Na perspectiva Technology, a classificação considera os mecanismos de automação da implantação disponibilizados pela plataforma corporativa.
+A construção única e a promoção do mesmo artefato entre ambientes são oportunidades de aprimoramento. A promoção automática não é requisito para atribuir `present` a TC_05.
 
-Na perspectiva Team, entretanto, não foi evidenciada a adoção da prática de implantação contínua em produção, uma vez que a publicação ainda depende da integração do código entre branches, da criação de tags e do acionamento manual da implantação.
+Na perspectiva Team, a classificação considera a incorporação dos mecanismos de automação ao fluxo de trabalho da equipe. No cenário modernizado, identificamos a adoção parcial das práticas de entrega e implantação contínuas, embora permaneçam limitações relacionadas à integração das atividades e à necessidade de intervenções humanas.
 
 ### Justificativas relacionadas
 
@@ -361,7 +379,7 @@ Na perspectiva Team, entretanto, não foi evidenciada a adoção da prática de 
 | `M_55` | Technology | Recovery Automation |
 
 > [!IMPORTANT]
-> A classificação `partial` atribuída à automação da implantação na perspectiva Technology não implica a classificação da prática de implantação contínua da equipe no mesmo nível.
+> A coincidência dos valores de T_39 e TC_06 na modernização decorre de julgamentos distintos sobre a prática da equipe e a capacidade tecnológica.
 
 As justificativas completas estão disponíveis na [matriz de classificação](../classification/devops_classification_revised.xlsx).
 
@@ -478,11 +496,11 @@ flowchart TD
 
 ### Fontes complementares de evidências
 
-As evidências complementares utilizadas na análise estão disponíveis nos seguintes diretórios:
+Os diretórios a seguir documentam as evidências e indicam as condições de acesso.
 
 | Diretório | Conteúdo | Acesso |
 |-----------|----------|--------|
-| `evidence/` | Fontes empíricas sanitizadas e relatórios de evidências quantitativas. | [Consultar evidências](../../evidence/) |
+| `evidence/` | Consulta aos relatórios de evidências e à documentação da rastreabilidade das fontes empíricas, observadas as restrições de acesso e divulgação. | [Consultar documentação](../../evidence/README.md) |
 | `pipeline/` | Artefatos técnicos utilizados na análise longitudinal das versões V1–V4. | [Consultar artefatos](../../pipeline/) |
 | `classification/` | Matriz de classificação e justificativas associadas aos dois cenários. | [Consultar matriz](../classification/devops_classification_revised.xlsx) |
 
@@ -552,8 +570,8 @@ Os arquivos PNG possuem fundo branco para favorecer a visualização dos diagram
 
 | Cenário | PDF | PNG |
 |---------|:---:|:---:|
-| Legado | [Consultar](./legacy/taxonomy_instantiation_legacy.pdf) | [Consultar](./legacy/taxonomy_instantiation_legacy.png) |
-| Modernizado | [Consultar](./modernization/taxonomy_instantiation_modernization.pdf) | [Consultar](./modernization/taxonomy_instantiation_modernization.png) |
+| Legado | [Consultar](./legacy/taxonomy_instantiation_legacy_revised.pdf) | [Consultar](./legacy/taxonomy_instantiation_legacy_revised.png) |
+| Modernizado | [Consultar](./modernization/taxonomy_instantiation_modernization_revised.pdf) | [Consultar](./modernization/taxonomy_instantiation_modernization_revised.png) |
 
 [↑ Voltar ao sumário](#sumário)
 
@@ -565,7 +583,7 @@ A instanciação representa as práticas DevOps identificadas a partir das evid�
 
 ### Limitações das evidências
 
-A ausência de determinada prática indica que sua adoção não foi identificada pelas evidências consideradas na análise.
+A classificação de uma prática como ausente requer evidências suficientes de sua não adoção no escopo analisado. A insuficiência de evidências, isoladamente, não fundamenta essa classificação.
 
 A disponibilidade e a abrangência das evidências delimitam as classificações atribuídas aos elementos da taxonomia.
 
@@ -643,7 +661,7 @@ Os nomes dos elementos, a estrutura conceitual e os valores das enumerações ut
 | Sumário deste documento | [Voltar ao sumário](#sumário) |
 | Diagramas de instanciação | [Acesso rápido](#acesso-rápido) |
 | Matriz de classificação | [Consultar matriz](../classification/devops_classification_revised.xlsx) |
-| Evidências empíricas | [Consultar evidências](../../evidence/README.md) |
+| Relatórios e rastreabilidade das fontes de acesso restrito | [Consultar documentação](../../evidence/README.md) |
 | Análise longitudinal do pipeline | [Consultar análise](../../pipeline/README.md) |
 | Ciclo de evolução da maturidade DevOps | [Consultar proposta](../evolution-cycle/README.md) |
 
